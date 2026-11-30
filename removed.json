@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "sample-plugin",
+    "repo": "vicentzamoras/dashai-sample-plugin",
+    "type": "withdrawn",
+    "reason": "Plugin de ejemplo para el tour guiado; el tour ya no lo usa.",
+    "date": "2026-11-30"
+  }
+]
