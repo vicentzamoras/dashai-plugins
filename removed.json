@@ -5,12 +5,5 @@
     "type": "withdrawn",
     "reason": "Plugin de ejemplo para el tour guiado; el tour ya no lo usa.",
     "date": "2026-11-30"
-  },
-  {
-    "id": "explainers-plus",
-    "repo": "centzlostres/explainers-plus",
-    "type": "critical",
-    "reason": "Evaluation of the store (e2e).",
-    "date": "2026-12-02"
   }
 ]
